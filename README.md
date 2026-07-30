@@ -1,16 +1,124 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Nikhil Raj</h1>
 
-<!--
-**Nikhilraj327/Nikhilraj327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Product Engineer passionate about building Android, AI, Robotics & Embedded Products
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building products from idea to prototype and production.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+I'm a B.Tech student at **NIT Sikkim** with a passion for turning ideas into real products.
+
+My interests span across:
+
+- 📱 Android Development
+- 🤖 Robotics
+- 🧠 Artificial Intelligence
+- 🔌 Embedded Systems
+- 🚀 Product Engineering
+
+I enjoy building complete products—from concept and architecture to implementation, testing, and deployment.
+
+---
+
+## 🚀 Current Focus
+
+- 📱 Improving **MapMystery**
+- 🧠 Exploring AI-powered products
+- 🤖 Building Robotics & Embedded Systems projects
+- 📚 Continuously learning Product Engineering
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+- Kotlin
+- Python
+- C++
+- C
+- JavaScript
+
+### Mobile Development
+
+- Android
+- React Native
+- Firebase
+- Mapbox
+
+### Robotics & Embedded
+
+- ROS
+- ESP32
+- Arduino
+- OpenCV
+- ArduPilot
+
+### Design & Engineering
+
+- Autodesk Fusion 360
+- Unity
+
+---
+
+## 📌 Featured Projects
+
+### 📱 MapMystery
+
+A location-based Android puzzle game published on Google Play.
+
+**Tech Stack**
+
+- Kotlin
+- Firebase
+- Mapbox
+- MVVM
+
+---
+
+### 📟 Cubelyt
+
+A BLE-powered smart desktop display ecosystem combining an Android application with an ESP32 hardware device.
+
+**Highlights**
+
+- Android App
+- BLE Communication
+- ESP32 Firmware
+- Firebase Backend
+
+---
+
+### 🤖 Swarm Drone Search & Rescue
+
+Autonomous drone coordination system developed for robotics applications using ROS and simulation tools.
+
+---
+
+## 🎯 Interests
+
+I'm particularly interested in building products in:
+
+- AI Applications
+- Android
+- SaaS
+- Robotics
+- Embedded Systems
+- Product Design
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: *https://www.linkedin.com/in/nikhil-raj-574a1a2ab/*
+- 📧 Email: **nikhilrajblue@gmail.com**
+
+---
+
+> *"The best way to predict the future is to build it."*
