@@ -95,9 +95,16 @@ A BLE-powered smart desktop display ecosystem combining an Android application w
 
 ---
 
-### 🤖 Swarm Drone Search & Rescue
+### 🚤 Autonomous Water Surface Cleaning Robot (SIH 2024)
 
-Autonomous drone coordination system developed for robotics applications using ROS and simulation tools.
+A complete mechanical CAD project for an autonomous water-surface cleaning robot designed during Smart India Hackathon 2024, featuring a modular twin-hull architecture and conveyor-based waste collection system.
+
+**Highlights**
+
+- Autodesk Fusion 360
+- Mechanical CAD Design
+- Modular Assembly
+- Engineering Documentation
 
 ---
 
